@@ -1,103 +1,83 @@
 # Vincent Walker
 
-[Skills](#skills) | [Key Achievements](#key-achievements) | [Career](#career) | [Interests](#interests) | [Website](https://www.vincethewalker.com/) | [LinkedIn](https://www.linkedin.com/in/vincethewalker/) | [GitHub](https://github.com/)
+London SW19 | 07796 604 660 | [vincethewalker@gmail.com](mailto:vincethewalker@gmail.com) | [LinkedIn](https://www.linkedin.com/in/vincethewalker/) | [Website](https://www.vincethewalker.com/) | [GitHub](https://github.com/)
 
-Senior Software Engineer with 7+ years of experience architecting scalable web applications within fast-paced startup environments.
-
-Specialising in Ruby on Rails, React.js, and Hotwire, with a proven track record of building high-quality, maintainable software across the full product lifecycle. Experienced working with cross-functional and international teams to deliver impactful products, scalable systems, and user-focused features.
-
-Combines deep technical ownership with strong commercial awareness from a previous career in client management, sales, and performance strategy.
+[Professional Profile](#professional-profile) | [Technical Skills](#technical-skills) | [Career Summary](#career-summary) | [Earlier Career](#earlier-career) | [Education](#education)
 
 ---
 
-## Skills
+## Professional Profile
 
-❖ Ruby on Rails  ❖ React.js  ❖ JavaScript  
-❖ Hotwire  ❖ Turbo / Turbo Streams / Turbo Frames  ❖ Stimulus.js  
-❖ PostgreSQL  ❖ Redis / Sidekiq  ❖ Solid Queue / Solid Cache  
-❖ Tailwind CSS  ❖ Docker ❖ AWS / Heroku  
-❖ CI/CD  ❖ GitHub  ❖ RSpec / TDD  
+Senior Ruby on Rails contract engineer with 7+ years of production experience across healthtech, e-commerce and marketplace platforms. I provide hands-on engineering services through Mercantiworld, working with established teams on Rails applications and full-stack delivery. Experienced with PostgreSQL, React, Hotwire, AWS and background jobs, from technical design through testing and deployment. I use Claude Code and Cursor for AI-assisted feature development, testing and technical planning, while maintaining responsibility for code quality and architectural decisions. My earlier commercial career informs practical product decisions.
 
 ---
 
-## Key Achievements
+## Technical Skills
 
-### 🚀 Engineering Leadership
-Rapidly evolved from a self-taught developer into a senior engineer architecting complex production-grade Ruby on Rails applications across startup environments.
-
-### ⚡ System Optimisation — Boilerjuice
-Engineered a dynamic site-reporting tool using AWS DynamoDB for real-time data ingestion, improving operational visibility for customer service agents and field engineers.
-
-### 🔐 Architecture & Security — Mercantiworld
-Independently architected and launched a full-stack SaaS MVP using Rails 8 and Hotwire, integrating Stripe, Braintree, AWS S3, Elastic Beanstalk, and Lightsail. Performed smoke and stress testing to validate production readiness.
-
-### 🌎 Global Scaling — Scan.com
-Core contributor to the engineering team that designed and deployed a nationwide US B2B scheduling platform supporting Admin, Legal, and Healthcare user portals.
-
-### 📈 Process Improvement — King & McGaw
-Improved application stability and reduced regression cycles by increasing automated test coverage from 40% to 85% using RSpec.
+❖ Ruby on Rails  ❖ PostgreSQL  ❖ React.js  ❖ Hotwire  
+❖ Stimulus.js  ❖ Turbo  
+❖ AWS / Heroku  ❖ Redis / Sidekiq  ❖ Solid Queue  ❖ Solid Cache  
+❖ Docker  ❖ CI/CD  
+❖ AI-Development  ❖ Claude Code  ❖ Cursor  
 
 ---
 
-## Career
+## Career Summary
 
-### FOUNDER & LEAD ENGINEER — MERCANTIWORLD  
+### SENIOR RUBY ON RAILS CONTRACT ENGINEER AND FOUNDER — MERCANTIWORLD  
 **July 2025 – Present**
 
-* Independently designed and launched a Rails 8 + Hotwire e-commerce platform from the ground up.
-* Architected scalable AWS infrastructure using Elastic Beanstalk and S3.
-* Integrated multi-provider payment gateways including Stripe and Braintree.
-* Deepened expertise in Rails 8, Solid Queue, Solid Cache, and modern full-stack architecture through end-to-end ownership.
-* Currently maintained as an active side project.
+* Mercantiworld is my company for independent Rails engineering engagements and development of bespoke e-commerce technology. Since June 2026, client contract work has been my main focus.
+* Used AI-assisted development (Claude and Cursor) to support Rails implementation, refactoring, debugging and testing, applying engineering judgement and code review to maintain production quality.
+* Designed and built a Rails 8 and Hotwire e-commerce platform, integrating Stripe and Braintree payments and AWS infrastructure including Elastic Beanstalk and S3.
 
 ---
 
 ### PRODUCT ENGINEER — SCAN.COM (US ENGINEERING TEAM)  
 **November 2022 – July 2025**
 
-* Collaborated closely with the US product team to develop a nationwide B2B healthcare platform.
-* Built and implemented features across Admin, Referring Provider, and Attorney portals.
-* Contributed to the development of a Traumatic Brain Injury (TBI) assessment platform.
-* Built front-end features using React, Turbo Frames, Turbo Streams, and Stimulus.js.
+* Core contributor to the rebuild of the US B2B scheduling platform, with role-specific portals for attorneys, referring providers and administrators and complex access permissions.
+* Delivered a patient results portal that let imaging centres share scan results through provider-generated access links, owning Rails backend and React/Hotwire frontend work.
+* Built for an estimated 5,000 users in the initial Georgia rollout, with an architecture intended to support national expansion.
+* Collaborated on a Traumatic Brain Injury assessment tool, with attention to sensitive clinical data and user experience.
 
 ---
 
 ### FULL STACK RUBY ON RAILS DEVELOPER — BOILERJUICE  
 **July 2021 – November 2022**
 
-* Designed and developed a dynamic engineer reporting tool across both frontend and backend systems.
-* Integrated PostgreSQL (Heroku), AWS DynamoDB, and multiple APIs for real-time dashboard synchronisation.
-* Supported engineering operations and internal customer service tooling.
-* Worked extensively with Rails, JavaScript, and RSpec testing.
+* Built an iPad-friendly field data capture tool for heating oil tank inspections, recording customer and tank details and dip measurements.
+* Owned Rails, PostgreSQL and responsive frontend delivery for engineers working on site.
+* Extended AWS DynamoDB integration to sync submissions in real time and give customer service teams current field data.
 
 ---
 
-### RUBY ON RAILS DEVELOPER — KING & MCGAW  
+### RUBY ON RAILS DEVELOPER — KING AND MCGAW  
 **February 2021 – July 2021**
 
-* Developed and maintained the main retail platform using Rails 6.1, Vue.js, and Tailwind CSS.
-* Increased automated test coverage from 40% to 85% using RSpec.
-* Improved platform stability and reduced production regressions.
-* Worked on SEO and customer experience improvements.
+* Improved e-commerce product pages, search, filtering and checkout using Rails, Vue.js and Tailwind CSS.
+* Expanded RSpec coverage from 40% to 85%, improving confidence in releases.
 
 ---
 
 ### BUSINESS SYSTEMS DEVELOPER — HOSTELLING INTERNATIONAL  
 **June 2019 – November 2020**
 
-* Improved the frontend experience across the HI Hostels platform.
-* Worked with Ruby, HTML, CSS (Bootstrap), and JavaScript to align the platform with updated brand guidelines.
-* Enhanced user experience through UI improvements and frontend feature updates.
+* Improved the frontend experience on hihostels.com using Ruby, HTML, CSS and JavaScript.
 
 ---
 
-## Interests
+## Earlier Career
 
-### ✈️ Travel
-I enjoy travelling and experiencing different cultures and environments around the world.
+### PHARMACEUTICAL SALES  
+**April 2004 – May 2019**
 
-### 🧠 Continuous Learning
-Passionate about learning modern Rails architecture, scalable systems, and emerging web technologies.
+* At GSK Vaccines, managed the Travel Vaccine portfolio across South London for 12 years, growing revenue 4–5% annually in a declining market.
+* Held subsequent roles at Aymes Nutrition and earlier positions in medical sales before transitioning to software engineering.
 
-### 🏋️ Fitness
-Enjoy staying active and maintaining a healthy work-life balance.
+---
+
+## Education
+
+* Diploma in Sales Management — Damelin College, South Africa
+* Secondary School — Damelin College, South Africa
